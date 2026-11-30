@@ -6,17 +6,16 @@ describe('ColaboradoresController', () => {
 
   beforeEach(async () => {
     const module: TestingModule = await Test.createTestingModule({
-
       controllers: [ColaboradoresController],
-
     }).compile();
+
     controller = module.get<ColaboradoresController>(ColaboradoresController);
   });
 
   it('should be defined', () => {
     expect(controller).toBeDefined();
   });
-  
+
   it('create deve confirmar o cadastro', () => {
     const resultado = controller.create({
       nome: 'Ana Souza',
