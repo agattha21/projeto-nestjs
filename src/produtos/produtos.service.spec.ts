@@ -22,7 +22,7 @@ describe('ProdutosService', () => {
       preco: 3500,
     });
   });
-
+  
   it('findOne deve lançar BadRequestException para ID não numérico', () => {
     expect(() => service.findOne('abc')).toThrow(
       new BadRequestException('O ID fornecido deve ser do tipo inteiro'),
